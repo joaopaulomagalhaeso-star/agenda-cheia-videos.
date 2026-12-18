@@ -1,0 +1,7 @@
+{
+  "name": "novelinha-motor",
+  "private": true,
+  "type": "module",
+  "description": "Motor de animação da Novelinha da Manicure (canvas 2D + ffmpeg)",
+  "dependencies": { "@napi-rs/canvas": "^0.1.65" }
+}

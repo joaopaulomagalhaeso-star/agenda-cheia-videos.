@@ -1,0 +1,41 @@
+{
+  "id": "ep01",
+  "serie": "Novelinha da Manicure",
+  "titulo": "A Agenda Vazia",
+  "selo": "Novelinha da Manicure · Ep. 1",
+  "capa": "ELA VISUALIZOU E SUMIU",
+  "legenda_post": "Perguntou o preço, visualizou e evaporou. 💅 Toda manicure já teve uma Sumilda?",
+  "formato": { "largura": 1080, "altura": 1920, "fps": 30, "duracao": 34.0 },
+
+  "_falas": "Cada fala tem um início (segundos) e partes. Cada parte vira um trecho de voz e uma legenda. 'pausa' é o respiro entre partes. Para mudar texto ou tempo, edite aqui e rode build.sh.",
+  "falas": [
+    { "id": "f1", "personagem": "sumilda", "inicio": 0.35, "partes": ["Amiga, quanto tá pé e mão?"] },
+    { "id": "f2", "personagem": "dani", "inicio": 4.0, "partes": ["Opa. Mais um horário!"], "volume": 0.8 },
+    { "id": "f3", "personagem": "dani", "inicio": 12.1, "partes": ["Ué… evaporou."] },
+    { "id": "f4", "personagem": "dani", "inicio": 17.4, "partes": ["Se eu preencher esses horários da virada,", "dá pra pagar o aluguel."], "pausa": 0.35 },
+    { "id": "f5", "personagem": "cida", "inicio": 23.45, "partes": ["Pronto, Márcia.", "Seu próximo horário já tá marcado, viu?"], "pausa": 0.4 },
+    { "id": "f6", "personagem": "dani", "inicio": 30.45, "partes": ["Ela já sai com o próximo marcado?"] }
+  ],
+
+  "_efeitos": "Efeitos sonoros: tipo e instante em segundos.",
+  "efeitos": [
+    { "tipo": "vibra", "t": 0.05 },
+    { "tipo": "tecla", "t": 5.75 },
+    { "tipo": "tecla", "t": 5.95 },
+    { "tipo": "tecla", "t": 6.12 },
+    { "tipo": "envio", "t": 6.4 },
+    { "tipo": "visto", "t": 8.1 },
+    { "tipo": "puf", "t": 10.05 },
+    { "tipo": "folha", "t": 14.25 },
+    { "tipo": "folha", "t": 15.55 },
+    { "tipo": "papel_mesa", "t": 16.35 },
+    { "tipo": "sino_porta", "t": 23.1 },
+    { "tipo": "agenda_fecha", "t": 27.15 }
+  ],
+
+  "trilha": { "volume": 0.32, "abaixa_na_fala": 0.28, "clima": [[0, "leve"], [14.0, "preocupada"], [23.0, "curiosa"]] },
+
+  "variantes": {
+    "abertura-b": { "f1": { "partes": ["Amiga, quanto tá pé e mão pra virada?"] } }
+  }
+}
